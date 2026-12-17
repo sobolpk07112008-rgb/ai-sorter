@@ -1,0 +1,12 @@
+﻿# Игнорируем всё по умолчанию, кроме кода и конфигов сортера
+*
+!.gitignore
+!AGENTS.md
+!Start_OpenCode.cmd
+!*.py
+!*.ps1
+!*.cs
+!*.json
+!*.md
+!*.bat
+!*.cmd
